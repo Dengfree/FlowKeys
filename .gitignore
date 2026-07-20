@@ -1,0 +1,27 @@
+# Build outputs
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Visual Studio / VS Code workspace state
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Local tool settings
+.claude/settings.local.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Publish output
+publish/
+artifacts/
+
+# User-specific FlowKeys configuration
+config.json
+flowkeys_config.json

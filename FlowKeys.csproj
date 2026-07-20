@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <AssemblyName>FlowKeys</AssemblyName>
+    <RootNamespace>FlowKeys</RootNamespace>
+    <Product>FlowKeys</Product>
+    <Title>FlowKeys</Title>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <PublishSingleFile>true</PublishSingleFile>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>FlowF_IconPack\FlowF.ico</ApplicationIcon>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="tests\**\*.cs" />
+    <Resource Include="FlowF_IconPack\FlowF.ico" />
+    <Resource Include="Assets\Fonts\DMMono-Light.ttf" />
+    <Resource Include="Assets\Fonts\DMMono-Regular.ttf" />
+    <Resource Include="Assets\Fonts\DMMono-Medium.ttf" />
+    <Resource Include="Assets\Fonts\Manrope-Regular.ttf" />
+    <Resource Include="Assets\Fonts\Manrope-Medium.ttf" />
+    <Resource Include="Assets\Fonts\Manrope-SemiBold.ttf" />
+    <Resource Include="Assets\Fonts\Manrope-Bold.ttf" />
+  </ItemGroup>
+
+</Project>

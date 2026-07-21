@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"path": "../OverKeys-main"
+		},
+		{
+			"path": "../OnScreenKeyboard"
+		}
+	],
+	"settings": {
+		"chat.tools.terminal.autoApprove": {
+			"dotnet test": true
+		}
+	}
+}

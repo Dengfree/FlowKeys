@@ -8,7 +8,7 @@
 
 FlowKeys 是一个使用 .NET 8 和 WPF 开发的 Windows 悬浮键盘。它能够实时显示物理键盘按键状态，也可以作为屏幕键盘向当前窗口发送输入。
 
-项目提供多种内置键盘布局、外观定制、学习模式、全局快捷键、自动隐藏、鼠标穿透、自定义布局与 Kanata 层同步等功能，适合练习 Colemak、Dvorak、Canary、Graphite 等替代键盘布局。
+项目提供多种内置键盘布局、外观定制、学习模式、全局快捷键、自动隐藏、鼠标穿透、自定义布局与 Kanata 层同步等功能，适合练习 Colemak、Dvorak、Colemak-DH、Workman 等替代键盘布局。
 
 ## 主要功能
 
@@ -98,21 +98,6 @@ dotnet run --project .\FlowKeys.csproj -c Release
 - Colemak
 - Dvorak
 - Colemak-DH
-- Colemak-DH Matrix
-- Canaria
-- Canary
-- Canary Matrix
-- Engram
-- Focal
-- Gallium
-- Gallium V2
-- Graphite
-- Halmak
-- Hands Down
-- NERPS
-- Norman
-- Sturdy
-- Sturdy Angle
 - Workman
 
 还可以通过高级配置添加自定义布局，并覆盖同名的内置布局。
